@@ -474,234 +474,6 @@ button,a{cursor:pointer;text-decoration:none;font-family:inherit}
 .menu-item{
   display:flex;align-items:center;justify-content:space-between;
   background:var(--dark2);border:1px solid var(--line);
-  border-radius:var(--r-sm);padding:.85remus:20px;padding:.35rem .85rem;
-  font-size:.75rem;font-weight:700;flex:1;text-align:center;min-width:120px;
-}
-.pred-chip.locked{
-  background:rgba(255,107,0,.08);border-color:rgba(255,107,0,.25);
-  color:var(--orange);cursor:pointer;
-}
-.odds-chip{
-  background:linear-gradient(135deg,var(--orange),var(--orange-lt));
-  color:#fff;border-radius:20px;
-  padding:.35rem .85rem;font-size:.8rem;font-weight:800;
-  white-space:nowrap;
-}
-.banker-tag{
-  background:gold;color:#111;font-size:.6rem;font-weight:900;
-  padding:.15rem .5rem;border-radius:20px;margin-left:.3rem;
-  letter-spacing:.05em;vertical-align:middle;
-}
-
-/* ===================================================
-   FILTER PILLS
-=================================================== */
-.filter-row{
-  display:flex;gap:.5rem;padding:.5rem .9rem .7rem;
-  overflow-x:auto;scrollbar-width:none;
-}
-.filter-row::-webkit-scrollbar{display:none}
-.fp{
-  flex-shrink:0;padding:.4rem .9rem;
-  background:var(--dark3);border:1px solid var(--dark5);
-  border-radius:20px;font-size:.73rem;font-weight:600;
-  color:var(--muted2);transition:all .2s;
-}
-.fp.active{background:var(--orange);border-color:var(--orange);color:#fff}
-
-/* ===================================================
-   VIP SECTION
-=================================================== */
-.vip-hero{
-  margin:.9rem .9rem .6rem;
-  background:linear-gradient(135deg,#1A0A00,#221200);
-  border:1px solid rgba(255,107,0,.4);border-radius:var(--r);
-  padding:1.4rem;text-align:center;position:relative;overflow:hidden;
-}
-.vip-hero::before{
-  content:'';position:absolute;inset:0;
-  background:radial-gradient(ellipse at 50% 0%,rgba(255,107,0,.22),transparent 68%);
-}
-.vip-hero h2{font-family:var(--font-display);font-size:2rem;letter-spacing:.1em;position:relative}
-.vip-hero p{font-size:.8rem;color:var(--muted2);margin-top:.4rem;position:relative}
-
-/* Currency switcher */
-.currency-bar{
-  display:flex;align-items:center;gap:.4rem;
-  padding:.4rem .9rem .3rem;overflow-x:auto;scrollbar-width:none;
-}
-.currency-bar::-webkit-scrollbar{display:none}
-.currency-bar label{font-size:.65rem;font-weight:700;color:var(--muted);white-space:nowrap;flex-shrink:0;letter-spacing:.05em}
-.curr-btn{
-  flex-shrink:0;padding:.3rem .7rem;border-radius:20px;
-  font-size:.7rem;font-weight:700;border:1px solid var(--dark5);
-  background:var(--dark3);color:var(--muted2);transition:all .2s;
-}
-.curr-btn.active{background:var(--dark4);border-color:var(--muted);color:var(--text)}
-
-/* Plans */
-.plans-grid{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;padding:0 .9rem .7rem}
-.plan-card{
-  background:var(--dark2);border:2px solid var(--dark4);
-  border-radius:var(--r);padding:1.1rem .9rem 1rem;
-  text-align:center;cursor:pointer;transition:all .2s;
-  position:relative;overflow:hidden;
-}
-.plan-card.popular{border-color:var(--orange);background:rgba(255,107,0,.07)}
-.plan-best{
-  position:absolute;top:0;left:50%;transform:translateX(-50%);
-  background:var(--orange);color:#fff;font-size:.6rem;font-weight:900;
-  padding:.18rem .7rem;border-radius:0 0 8px 8px;letter-spacing:.08em;white-space:nowrap;
-}
-.plan-name{font-size:.68rem;font-weight:700;color:var(--muted);letter-spacing:.1em;margin-bottom:.4rem}
-.plan-price{font-family:var(--font-display);font-size:2rem;line-height:1}
-.plan-card.popular .plan-price{color:var(--orange)}
-.plan-curr{font-size:.7rem;color:var(--muted);margin-top:.15rem}
-.plan-save{font-size:.68rem;color:var(--win);font-weight:700;margin-top:.3rem}
-
-.unlock-btn{
-  display:flex;align-items:center;justify-content:center;gap:.5rem;
-  margin:.4rem .9rem .9rem;
-  background:linear-gradient(135deg,var(--orange),var(--orange-lt));
-  border:none;border-radius:var(--r-sm);
-  padding:.9rem;font-size:.9rem;font-weight:800;color:#fff;
-  box-shadow:0 4px 22px var(--orange-glow);
-  width:calc(100% - 1.8rem);
-  transition:transform .15s,box-shadow .15s;
-}
-.unlock-btn:active{transform:scale(.97)}
-
-/* Payment modal */
-.modal-overlay{
-  position:fixed;inset:0;background:rgba(0,0,0,.8);
-  z-index:200;display:none;align-items:flex-end;justify-content:center;
-  backdrop-filter:blur(5px);
-}
-.modal-overlay.show{display:flex}
-.modal-sheet{
-  background:var(--dark2);border-radius:22px 22px 0 0;
-  padding:1.4rem 1.1rem 2.5rem;width:100%;max-width:520px;
-  animation:slideUp .3s cubic-bezier(.22,1,.36,1);
-  max-height:92vh;overflow-y:auto;
-}
-@keyframes slideUp{from{transform:translateY(100%)}to{transform:translateY(0)}}
-.modal-handle{width:2.5rem;height:.22rem;background:var(--dark5);border-radius:2px;margin:0 auto 1.3rem}
-.modal-title{font-family:var(--font-display);font-size:1.75rem;letter-spacing:.06em;margin-bottom:.25rem}
-.modal-sub{font-size:.8rem;color:var(--muted2);margin-bottom:1.1rem}
-
-/* Country tabs in modal */
-.country-tabs{display:flex;gap:.4rem;overflow-x:auto;scrollbar-width:none;margin-bottom:.9rem;padding-bottom:.2rem}
-.country-tabs::-webkit-scrollbar{display:none}
-.ctab{
-  flex-shrink:0;padding:.4rem .85rem;border-radius:20px;
-  font-size:.75rem;font-weight:700;border:1px solid var(--dark5);
-  background:var(--dark3);color:var(--muted2);transition:all .2s;white-space:nowrap;
-}
-.ctab.active{background:var(--orange);border-color:var(--orange);color:#fff}
-
-.payment-panel{display:none}
-.payment-panel.show{display:block}
-.payment-method{
-  display:flex;align-items:center;gap:.75rem;
-  background:var(--dark3);border:1px solid var(--dark4);
-  border-radius:var(--r-sm);padding:.9rem;margin-bottom:.55rem;
-}
-.pm-icon{
-  width:2.8rem;height:2.8rem;border-radius:10px;
-  display:flex;align-items:center;justify-content:center;
-  font-size:1.25rem;flex-shrink:0;
-}
-.pm-info h3{font-size:.85rem;font-weight:700;margin-bottom:.1rem}
-.pm-info p{font-size:.72rem;color:var(--muted);line-height:1.4}
-.modal-input{
-  width:100%;background:var(--dark3);border:1px solid var(--dark5);
-  border-radius:var(--r-sm);padding:.75rem .9rem;
-  font-size:.9rem;color:var(--text);font-family:var(--font-body);
-  outline:none;margin-bottom:.6rem;
-}
-.modal-input:focus{border-color:var(--orange)}
-.modal-btn{
-  width:100%;background:linear-gradient(135deg,var(--orange),var(--orange-lt));
-  border:none;border-radius:var(--r-sm);
-  padding:.9rem;font-size:.9rem;font-weight:800;color:#fff;margin-bottom:.5rem;
-}
-.modal-cancel{
-  width:100%;background:transparent;border:1px solid var(--dark5);
-  border-radius:var(--r-sm);padding:.8rem;
-  font-size:.85rem;font-weight:600;color:var(--muted);
-}
-
-/* ===================================================
-   RESULTS
-=================================================== */
-.tab-bar{display:flex;gap:.3rem;padding:.6rem .9rem .4rem;background:var(--dark3);margin:.5rem .9rem .1rem;border-radius:var(--r-sm)}
-.tab-btn{
-  flex:1;padding:.55rem;border-radius:8px;
-  font-size:.75rem;font-weight:700;color:var(--muted);
-  border:none;background:none;font-family:var(--font-body);transition:all .2s;
-}
-.tab-btn.active{background:var(--orange);color:#fff}
-
-.result-card{
-  background:var(--dark2);border:1px solid var(--line);
-  border-radius:var(--r);margin-bottom:.6rem;overflow:hidden;
-}
-.result-head{
-  display:flex;align-items:center;justify-content:space-between;
-  padding:.55rem .9rem;background:var(--dark3);border-bottom:1px solid var(--line);
-}
-.result-league{font-size:.68rem;font-weight:600;color:var(--muted2)}
-.result-date{font-size:.68rem;color:var(--muted)}
-.result-body{padding:.85rem}
-.result-teams{display:flex;align-items:center;gap:.6rem;margin-bottom:.7rem}
-.r-crest{
-  width:30px;height:30px;border-radius:50%;
-  background:var(--dark3);display:flex;align-items:center;
-  justify-content:center;font-size:.9rem;overflow:hidden;flex-shrink:0;
-}
-.r-crest img{width:100%;height:100%;object-fit:contain;border-radius:50%}
-.r-match{font-size:.85rem;font-weight:700;flex:1}
-.r-score{font-family:var(--font-display);font-size:1.35rem;color:var(--orange);white-space:nowrap}
-.result-bottom{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
-.r-pred{font-size:.75rem;color:var(--muted2)}
-.status-pill{
-  display:inline-flex;align-items:center;gap:.3rem;
-  padding:.3rem .75rem;border-radius:20px;
-  font-size:.7rem;font-weight:800;letter-spacing:.05em;
-}
-.s-win{background:rgba(34,197,94,.12);color:var(--win);border:1px solid rgba(34,197,94,.25)}
-.s-loss{background:rgba(239,68,68,.12);color:var(--loss);border:1px solid rgba(239,68,68,.25)}
-.s-void{background:rgba(245,158,11,.12);color:var(--void);border:1px solid rgba(245,158,11,.25)}
-
-/* ===================================================
-   PROFILE
-=================================================== */
-.profile-hero{
-  background:var(--dark2);border-bottom:1px solid var(--line);
-  padding:1.6rem 1.1rem 1.3rem;text-align:center;
-}
-.p-avatar{
-  width:72px;height:72px;border-radius:50%;margin:0 auto .9rem;
-  background:linear-gradient(135deg,var(--orange),var(--orange-lt));
-  display:flex;align-items:center;justify-content:center;
-  font-family:var(--font-display);font-size:2.2rem;color:#fff;
-}
-.p-name{font-size:1.15rem;font-weight:800;margin-bottom:.2rem}
-.p-role{font-size:.78rem;color:var(--muted)}
-.p-vip-badge{
-  display:inline-flex;align-items:center;gap:.35rem;
-  background:rgba(255,107,0,.1);border:1px solid rgba(255,107,0,.3);
-  border-radius:20px;padding:.4rem .9rem;margin-top:.7rem;
-  font-size:.78rem;font-weight:700;color:var(--orange);
-}
-.profile-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;padding:.9rem}
-.ps-card{background:var(--dark2);border:1px solid var(--line);border-radius:var(--r-sm);padding:.7rem;text-align:center}
-.ps-val{font-family:var(--font-display);font-size:1.6rem;color:var(--orange)}
-.ps-lbl{font-size:.6rem;font-weight:700;color:var(--muted);letter-spacing:.06em;margin-top:.15rem}
-.menu-list{padding:.3rem .9rem .9rem}
-.menu-item{
-  display:flex;align-items:center;justify-content:space-between;
-  background:var(--dark2);border:1px solid var(--line);
   border-radius:var(--r-sm);padding:.85rem 1rem;margin-bottom:.5rem;cursor:pointer;
   transition:background .2s;
 }
@@ -818,6 +590,118 @@ button,a{cursor:pointer;text-decoration:none;font-family:inherit}
 .empty{text-align:center;padding:2.5rem 1rem;color:var(--muted);font-size:.85rem}
 
 /* ===================================================
+   SLIDERS — TICKETS & TESTIMONIALS
+=================================================== */
+
+/* Section label */
+.slider-section{margin:.9rem 0 0}
+.slider-label{
+  display:flex;align-items:center;gap:.5rem;
+  padding:.3rem .9rem .5rem;
+}
+.slider-label .sl-icon{font-size:1rem}
+.slider-label h3{font-size:.85rem;font-weight:800;flex:1}
+.slider-label .sl-dots{display:flex;gap:.35rem;align-items:center}
+.sl-dot{
+  width:.45rem;height:.45rem;border-radius:50%;
+  background:var(--dark5);transition:all .3s;
+}
+.sl-dot.active{background:var(--orange);width:.9rem;border-radius:3px}
+
+/* Ticket slider */
+.ticket-slider-wrap{
+  overflow:hidden;position:relative;
+  padding:.2rem 0 .6rem;
+}
+.ticket-track{
+  display:flex;gap:.75rem;
+  padding:0 .9rem;
+  transition:transform .5s cubic-bezier(.4,0,.2,1);
+  will-change:transform;
+}
+.ticket-card{
+  flex-shrink:0;
+  width:200px;
+  background:var(--dark2);
+  border:1px solid var(--line);
+  border-radius:var(--r);
+  overflow:hidden;
+  position:relative;
+}
+.ticket-card-img{
+  width:100%;height:140px;
+  object-fit:cover;
+  background:var(--dark3);
+  display:flex;align-items:center;justify-content:center;
+  font-size:2.5rem;
+}
+.ticket-card-img img{width:100%;height:100%;object-fit:cover}
+.ticket-badge{
+  position:absolute;top:.5rem;right:.5rem;
+  background:var(--win);color:#fff;
+  font-size:.65rem;font-weight:800;letter-spacing:.05em;
+  padding:.2rem .55rem;border-radius:20px;
+}
+.ticket-info{padding:.65rem .75rem}
+.ticket-info .ti-odds{font-family:var(--font-display);font-size:1.3rem;color:var(--orange)}
+.ticket-info .ti-meta{font-size:.68rem;color:var(--muted);margin-top:.1rem}
+.ticket-info .ti-profit{font-size:.75rem;font-weight:700;color:var(--win);margin-top:.25rem}
+
+/* Shimmer placeholder for ticket images */
+.ticket-placeholder{
+  width:100%;height:140px;
+  background:linear-gradient(90deg,var(--dark3) 25%,var(--dark4) 50%,var(--dark3) 75%);
+  background-size:200% 100%;
+  animation:shimmer 1.5s infinite;
+  display:flex;align-items:center;justify-content:center;
+  flex-direction:column;gap:.4rem;color:var(--muted);font-size:.72rem;
+}
+@keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+.ticket-placeholder .tp-icon{font-size:2rem}
+
+/* Testimonial slider */
+.testi-track{
+  display:flex;gap:.75rem;
+  padding:0 .9rem;
+  transition:transform .5s cubic-bezier(.4,0,.2,1);
+  will-change:transform;
+}
+.testi-card{
+  flex-shrink:0;
+  width:260px;
+  background:var(--dark2);
+  border:1px solid var(--line);
+  border-radius:var(--r);
+  padding:1rem;
+  position:relative;
+}
+.testi-card::before{
+  content:'"';
+  position:absolute;top:.4rem;right:.9rem;
+  font-family:Georgia,serif;font-size:3.5rem;
+  color:var(--orange-dim);line-height:1;
+  pointer-events:none;
+}
+.testi-stars{font-size:.85rem;letter-spacing:.05em;margin-bottom:.5rem}
+.testi-text{font-size:.78rem;color:var(--muted2);line-height:1.55;margin-bottom:.75rem}
+.testi-author{display:flex;align-items:center;gap:.55rem}
+.testi-avatar{
+  width:2rem;height:2rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--orange),var(--orange-lt));
+  display:flex;align-items:center;justify-content:center;
+  font-size:.85rem;font-weight:800;color:#fff;flex-shrink:0;
+  font-family:var(--font-display);
+}
+.testi-name{font-size:.78rem;font-weight:700}
+.testi-country{font-size:.65rem;color:var(--muted)}
+
+/* Divider between two sliders */
+.slider-divider{
+  height:1px;background:var(--line);
+  margin:.9rem .9rem .3rem;
+}
+
+/* ===================================================
    RESPONSIVE TWEAKS
 =================================================== */
 @media(min-width:540px){
@@ -839,7 +723,7 @@ button,a{cursor:pointer;text-decoration:none;font-family:inherit}
      TOP BAR
 ═══════════════════════════════════════════════ -->
 <header class="topbar">
-  <div class="topbar-logo">ODDS<span>MASTER</span></div>
+  <img src="data:image/png;base64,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" alt="OddsMaster Pro" class="topbar-logo-img">
   <div class="topbar-right">
     <button class="notif-btn" onclick="showToast('🔥 Today\'s VIP 5+ Odds Accumulator is now available!','info')">
       🔔<div class="notif-dot"></div>
@@ -859,6 +743,162 @@ button,a{cursor:pointer;text-decoration:none;font-family:inherit}
     <div class="nb-icon">🔥</div>
     <p><strong>Today's VIP Tips are live!</strong> Unlock now for expert picks with high odds.</p>
   </div>
+
+  <!-- ══ WINNING TICKETS SLIDER ══ -->
+  <div class="slider-section">
+    <div class="slider-label">
+      <span class="sl-icon">🎟️</span>
+      <h3>Recent Winning Tickets</h3>
+      <div class="sl-dots" id="ticket-dots"></div>
+    </div>
+    <div class="ticket-slider-wrap">
+      <div class="ticket-track" id="ticket-track">
+
+        <!-- TICKET 1 — placeholder (replace src with real screenshot) -->
+        <div class="ticket-card">
+          <div class="ticket-card-img ticket-placeholder">
+            <div class="tp-icon">🎫</div>
+            <span>Ticket Screenshot</span>
+          </div>
+          <div class="ticket-badge">✅ WON</div>
+          <div class="ticket-info">
+            <div class="ti-odds">Odds: 5.80</div>
+            <div class="ti-meta">5-Fold Accumulator · 08 Mar</div>
+            <div class="ti-profit">+KSh 5,800 profit</div>
+          </div>
+        </div>
+
+        <!-- TICKET 2 -->
+        <div class="ticket-card">
+          <div class="ticket-card-img ticket-placeholder">
+            <div class="tp-icon">🎫</div>
+            <span>Ticket Screenshot</span>
+          </div>
+          <div class="ticket-badge">✅ WON</div>
+          <div class="ticket-info">
+            <div class="ti-odds">Odds: 12.40</div>
+            <div class="ti-meta">10-Fold Accumulator · 07 Mar</div>
+            <div class="ti-profit">+KSh 12,400 profit</div>
+          </div>
+        </div>
+
+        <!-- TICKET 3 -->
+        <div class="ticket-card">
+          <div class="ticket-card-img ticket-placeholder">
+            <div class="tp-icon">🎫</div>
+            <span>Ticket Screenshot</span>
+          </div>
+          <div class="ticket-badge">✅ WON</div>
+          <div class="ticket-info">
+            <div class="ti-odds">Odds: 8.20</div>
+            <div class="ti-meta">Banker Tip · 06 Mar</div>
+            <div class="ti-profit">+KSh 8,200 profit</div>
+          </div>
+        </div>
+
+        <!-- TICKET 4 -->
+        <div class="ticket-card">
+          <div class="ticket-card-img ticket-placeholder">
+            <div class="tp-icon">🎫</div>
+            <span>Ticket Screenshot</span>
+          </div>
+          <div class="ticket-badge">✅ WON</div>
+          <div class="ticket-info">
+            <div class="ti-odds">Odds: 6.50</div>
+            <div class="ti-meta">5-Fold Accumulator · 05 Mar</div>
+            <div class="ti-profit">+KSh 6,500 profit</div>
+          </div>
+        </div>
+
+        <!-- TICKET 5 -->
+        <div class="ticket-card">
+          <div class="ticket-card-img ticket-placeholder">
+            <div class="tp-icon">🎫</div>
+            <span>Ticket Screenshot</span>
+          </div>
+          <div class="ticket-badge">✅ WON</div>
+          <div class="ticket-info">
+            <div class="ti-odds">Odds: 15.00</div>
+            <div class="ti-meta">10-Fold Accumulator · 04 Mar</div>
+            <div class="ti-profit">+KSh 15,000 profit</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="slider-divider"></div>
+
+  <!-- ══ CLIENT TESTIMONIALS SLIDER ══ -->
+  <div class="slider-section">
+    <div class="slider-label">
+      <span class="sl-icon">💬</span>
+      <h3>What Our Members Say</h3>
+      <div class="sl-dots" id="testi-dots"></div>
+    </div>
+    <div class="ticket-slider-wrap">
+      <div class="testi-track" id="testi-track">
+
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p class="testi-text">"Won KSh 12,000 on the 10-fold accumulator last Friday. These guys are serious! Best prediction site I've used."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">J</div>
+            <div><div class="testi-name">James M.</div><div class="testi-country">🇰🇪 Nairobi, Kenya</div></div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p class="testi-text">"VIP tips are incredible. Won 3 accumulators in a row this week. Worth every shilling for the subscription!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">A</div>
+            <div><div class="testi-name">Amara K.</div><div class="testi-country">🇹🇿 Dar es Salaam, Tanzania</div></div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p class="testi-text">"I was skeptical at first but the free tips alone are better than paid services elsewhere. Now I'm VIP and loving it!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">R</div>
+            <div><div class="testi-name">Rahul S.</div><div class="testi-country">🇮🇳 Mumbai, India</div></div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p class="testi-text">"The banker tip hit yesterday at 1.22 odds. Simple money. Consistent wins every week with OddsMaster Pro."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">D</div>
+            <div><div class="testi-name">David O.</div><div class="testi-country">🇺🇬 Kampala, Uganda</div></div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p class="testi-text">"Monthly VIP is worth it. I made back 10x my subscription in the first week. Highly recommended to all bettors!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">M</div>
+            <div><div class="testi-name">Maria G.</div><div class="testi-country">🇵🇭 Manila, Philippines</div></div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p class="testi-text">"82% VIP win rate is real. I've tracked every tip for 2 months and they deliver. Admin replies fast too."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">P</div>
+            <div><div class="testi-name">Priya N.</div><div class="testi-country">🇳🇵 Kathmandu, Nepal</div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="slider-divider"></div>
 
   <div class="hero-card">
     <div class="hero-badge">🏆 TODAY'S PICKS</div>
@@ -1332,14 +1372,14 @@ button,a{cursor:pointer;text-decoration:none;font-family:inherit}
       <!-- STEP 1: Request payment details -->
       <p style="font-size:.8rem;font-weight:700;color:var(--text);margin-bottom:.55rem">📩 Step 1 — Request payment details from us:</p>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-bottom:.9rem">
-        <!-- ⚠️ Replace YOUR_WHATSAPP_NUMBER with your number e.g. 254712345678 (no + sign) -->
-        <a href="https://wa.me/YOUR_WHATSAPP_NUMBER?text=Hi%2C%20I%20want%20to%20subscribe%20to%20OddsMaster%20Pro%20VIP%20Tips.%20Please%20send%20me%20payment%20details."
+        <!-- ⚠️ Replace 254700000000 with your number e.g. 254712345678 (no + sign) -->
+        <a href="https://wa.me/254700000000?text=Hi%2C%20I%20want%20to%20subscribe%20to%20OddsMaster%20Pro%20VIP%20Tips.%20Please%20send%20me%20payment%20details."
            target="_blank"
            style="display:flex;align-items:center;justify-content:center;gap:.5rem;background:#25D366;border-radius:var(--r-sm);padding:.78rem;font-size:.82rem;font-weight:800;color:#fff;text-decoration:none">
           <span style="font-size:1.1rem">💬</span> WhatsApp
         </a>
-        <!-- ⚠️ Replace your@email.com with your real email address -->
-        <a href="mailto:your@email.com?subject=VIP%20Tips%20-%20Payment%20Details%20Request&body=Hi%2C%20I%20want%20to%20subscribe%20to%20OddsMaster%20Pro%20VIP%20Tips.%20Please%20send%20me%20payment%20details.%0A%0AMy%20name%3A%20%0AMy%20phone%3A%20%0APlan%20I%20want%3A%20Weekly%20%2F%20Monthly"
+        <!-- ⚠️ Replace oddsmaster.demo@gmail.com with your real email address -->
+        <a href="mailto:oddsmaster.demo@gmail.com?subject=VIP%20Tips%20-%20Payment%20Details%20Request&body=Hi%2C%20I%20want%20to%20subscribe%20to%20OddsMaster%20Pro%20VIP%20Tips.%20Please%20send%20me%20payment%20details.%0A%0AMy%20name%3A%20%0AMy%20phone%3A%20%0APlan%20I%20want%3A%20Weekly%20%2F%20Monthly"
            style="display:flex;align-items:center;justify-content:center;gap:.5rem;background:var(--dark4);border:1px solid var(--dark5);border-radius:var(--r-sm);padding:.78rem;font-size:.82rem;font-weight:800;color:var(--text);text-decoration:none">
           <span style="font-size:1.1rem">📧</span> Email Us
         </a>
@@ -1352,10 +1392,10 @@ button,a{cursor:pointer;text-decoration:none;font-family:inherit}
       <p style="font-size:.8rem;font-weight:700;color:var(--text);margin-bottom:.5rem">✅ Step 2 — After paying, send us your proof:</p>
       <p style="font-size:.75rem;color:var(--muted2);margin-bottom:.75rem;line-height:1.55">
         Email us your <strong style="color:var(--text)">payment screenshot</strong> + <strong style="color:var(--text)">phone number</strong> + <strong style="color:var(--text)">transaction ID</strong>.
-        We will activate your VIP access within <strong style="color:var(--orange)">30 minutes</strong>.
+        We will activate your VIP access within <strong style="color:var(--orange)">5 minutes</strong>.
       </p>
-      <!-- ⚠️ Replace your@email.com with your real email address -->
-      <a href="mailto:your@email.com?subject=VIP%20Payment%20Proof%20-%20OddsMaster%20Pro&body=Hi%2C%20I%20have%20paid%20for%20VIP%20Tips.%20Here%20are%20my%20details%3A%0A%0AFull%20Name%3A%20%0APhone%20Number%3A%20%0ATransaction%20ID%3A%20%0APlan%3A%20Weekly%20%2F%20Monthly%0APayment%20Method%20Used%3A%20%0ACountry%3A%20%0A%0A(Attach%20payment%20screenshot%20to%20this%20email)"
+      <!-- ⚠️ Replace oddsmaster.demo@gmail.com with your real email address -->
+      <a href="mailto:oddsmaster.demo@gmail.com?subject=VIP%20Payment%20Proof%20-%20OddsMaster%20Pro&body=Hi%2C%20I%20have%20paid%20for%20VIP%20Tips.%20Here%20are%20my%20details%3A%0A%0AFull%20Name%3A%20%0APhone%20Number%3A%20%0ATransaction%20ID%3A%20%0APlan%3A%20Weekly%20%2F%20Monthly%0APayment%20Method%20Used%3A%20%0ACountry%3A%20%0A%0A(Attach%20payment%20screenshot%20to%20this%20email)"
          style="display:flex;align-items:center;justify-content:center;gap:.6rem;background:linear-gradient(135deg,var(--orange),var(--orange-lt));border-radius:var(--r-sm);padding:.9rem;font-size:.88rem;font-weight:800;color:#fff;text-decoration:none;margin-bottom:.5rem;box-shadow:0 4px 18px var(--orange-glow)">
         <span style="font-size:1.1rem">📧</span> Send Payment Proof via Email
       </a>
@@ -1706,7 +1746,7 @@ function showPayPanel(country, el) {
 function submitPayment() {
   // Payment is now handled via WhatsApp/Email contact + email proof submission
   closeModal();
-  showToast('📧 Send payment proof to our email to activate VIP!','info');
+  showToast('📧 Send payment proof to our email — VIP activates in 5 mins!','info');
 }
 
 /* ════════════════════════════════════════════
@@ -1833,9 +1873,60 @@ function showToast(msg, type) {
 }
 
 /* ════════════════════════════════════════════
+   SLIDERS — AUTO-SLIDE ENGINE
+   ════════════════════════════════════════════ */
+function initSlider(trackId, dotsId, cardWidth, gap, intervalMs) {
+  var track   = document.getElementById(trackId);
+  var dotsEl  = document.getElementById(dotsId);
+  if (!track || !dotsEl) return;
+
+  var cards   = track.children;
+  var total   = cards.length;
+  var current = 0;
+  var step    = cardWidth + gap; // px per slide
+
+  // Build dots
+  dotsEl.innerHTML = '';
+  for (var i = 0; i < total; i++) {
+    var d = document.createElement('div');
+    d.className = 'sl-dot' + (i === 0 ? ' active' : '');
+    dotsEl.appendChild(d);
+  }
+
+  function goTo(idx) {
+    current = (idx + total) % total;
+    track.style.transform = 'translateX(-' + (current * step) + 'px)';
+    var dots = dotsEl.querySelectorAll('.sl-dot');
+    dots.forEach(function(d, i){ d.className = 'sl-dot' + (i === current ? ' active' : ''); });
+  }
+
+  // Auto-slide
+  var timer = setInterval(function(){ goTo(current + 1); }, intervalMs);
+
+  // Pause on touch
+  track.parentElement.addEventListener('touchstart', function(){ clearInterval(timer); }, {passive:true});
+  track.parentElement.addEventListener('touchend', function(){
+    timer = setInterval(function(){ goTo(current + 1); }, intervalMs);
+  }, {passive:true});
+
+  // Touch swipe support
+  var startX = 0;
+  track.parentElement.addEventListener('touchstart', function(e){ startX = e.touches[0].clientX; }, {passive:true});
+  track.parentElement.addEventListener('touchend', function(e){
+    var diff = startX - e.changedTouches[0].clientX;
+    if (Math.abs(diff) > 40) goTo(current + (diff > 0 ? 1 : -1));
+  }, {passive:true});
+}
+
+/* ════════════════════════════════════════════
    INIT
    ════════════════════════════════════════════ */
 renderHome();
+
+// Ticket cards: 200px wide + 12px gap, auto-slide every 3.5s
+initSlider('ticket-track', 'ticket-dots', 200, 12, 3500);
+// Testimonial cards: 260px wide + 12px gap, auto-slide every 4.5s
+initSlider('testi-track',  'testi-dots',  260, 12, 4500);
 </script>
 </body>
 </html>
